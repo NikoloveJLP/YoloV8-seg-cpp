@@ -1,0 +1,86 @@
+# -----------------------------
+# OS / Editor
+# -----------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.tmp
+*.log
+.idea/
+.vscode/
+
+# -----------------------------
+# Python cache (if any tools used)
+# -----------------------------
+__pycache__/
+*.pyc
+
+# -----------------------------
+# CMake / Build artifacts
+# -----------------------------
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+CTestTestfile.cmake
+Testing/
+install_manifest.txt
+
+# -----------------------------
+# Visual Studio artifacts
+# -----------------------------
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.ipch
+*.pdb
+*.obj
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.cache
+*.db
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# -----------------------------
+# Binaries / runtime outputs
+# -----------------------------
+*.exe
+*.dll
+*.lib
+*.exp
+*.manifest
+
+# -----------------------------
+# Local inference assets (large/private)
+# Keep structure, ignore contents
+# -----------------------------
+Model/
+input_Image/
+output_Image/
+runs/
+
+# ONNX Runtime / OpenCV local vendor packages
+onnxruntime-win-x64-*/
+opencv/
+
+# Keep placeholder files if you add them later
+!Model/.gitkeep
+!input_Image/.gitkeep
+!output_Image/.gitkeep
+!runs/.gitkeep

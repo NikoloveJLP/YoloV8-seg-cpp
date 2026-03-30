@@ -1,0 +1,15 @@
+# YoloX-cpp dependency checklist (Windows)
+
+# Core build tools
+CMake>=3.16
+Visual Studio 2022 (MSVC, C++17)
+
+# C++ libraries
+OpenCV>=4.13.0
+yaml-cpp
+ONNX Runtime GPU>=1.24.4
+
+# Optional for GPU inference
+NVIDIA Driver (RTX series)
+CUDA Toolkit 12.x
+cuDNN 9.x
